@@ -12,7 +12,7 @@ CHANGELOG (fixes):
 import platform
 
 # --- Carbon model (Eq. 2-3) ---
-C_EMBODIED   = 320.0     # kg CO2e, desktop manufacturing baseline  [ref10]
+C_EMBODIED   = 320.0     # kg CO2e, representative baseline; not a verbatim published figure (see paper, Sec. III-C)
 GAMMA_REC    = 0.6875    # recovery efficiency coefficient (tunable, see Sec. IV-D)
 U_MAX        = 43_800.0  # hours = 5-year operational lifecycle
 THETA_MIN    = 0.50      # non-recoverable gate (NOT a credit floor)

@@ -216,3 +216,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# generated outputs
+/fig_*.pdf
+/paper_placeholders.txt
+/benchmark_raw.csv
+/robust_stats.txt
+/table_ii_latency.txt
